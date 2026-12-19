@@ -16,6 +16,7 @@ Consistent daily practice — building towards FAANG placement interviews.
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0001-two-sum](https://github.com/krtk119/LeetCode-Problems/tree/main/0001-two-sum/) | Easy |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/krtk119/LeetCode-Problems/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0035-search-insert-position](https://github.com/krtk119/LeetCode-Problems/tree/main/0035-search-insert-position/) | Easy |
 | [0066-plus-one](https://github.com/krtk119/LeetCode-Problems/tree/main/0066-plus-one/) | Easy |
@@ -112,6 +113,7 @@ Consistent daily practice — building towards FAANG placement interviews.
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0001-two-sum](https://github.com/krtk119/LeetCode-Problems/tree/main/0001-two-sum/) | Easy |
 | [0012-integer-to-roman](https://github.com/krtk119/LeetCode-Problems/tree/main/0012-integer-to-roman/) | Medium |
 | [0169-majority-element](https://github.com/krtk119/LeetCode-Problems/tree/main/0169-majority-element/) | Easy |
 ## Divide and Conquer
