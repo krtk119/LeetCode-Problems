@@ -41,6 +41,7 @@ Consistent daily practice — building towards FAANG placement interviews.
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/krtk119/LeetCode-Problems/tree/main/0002-add-two-numbers/) | Medium |
 | [0007-reverse-integer](https://github.com/krtk119/LeetCode-Problems/tree/main/0007-reverse-integer/) | Medium |
+| [0009-palindrome-number](https://github.com/krtk119/LeetCode-Problems/tree/main/0009-palindrome-number/) | Easy |
 | [0012-integer-to-roman](https://github.com/krtk119/LeetCode-Problems/tree/main/0012-integer-to-roman/) | Medium |
 | [0066-plus-one](https://github.com/krtk119/LeetCode-Problems/tree/main/0066-plus-one/) | Easy |
 | [0069-sqrtx](https://github.com/krtk119/LeetCode-Problems/tree/main/0069-sqrtx/) | Easy |
