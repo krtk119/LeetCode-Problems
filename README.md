@@ -34,6 +34,7 @@ Consistent daily practice — building towards FAANG placement interviews.
 | [0005-longest-palindromic-substring](https://github.com/krtk119/LeetCode-Problems/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0006-zigzag-conversion](https://github.com/krtk119/LeetCode-Problems/tree/main/0006-zigzag-conversion/) | Medium |
 | [0012-integer-to-roman](https://github.com/krtk119/LeetCode-Problems/tree/main/0012-integer-to-roman/) | Medium |
+| [0013-roman-to-integer](https://github.com/krtk119/LeetCode-Problems/tree/main/0013-roman-to-integer/) | Easy |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/krtk119/LeetCode-Problems/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 | [0058-length-of-last-word](https://github.com/krtk119/LeetCode-Problems/tree/main/0058-length-of-last-word/) | Easy |
 | [0125-valid-palindrome](https://github.com/krtk119/LeetCode-Problems/tree/main/0125-valid-palindrome/) | Easy |
@@ -44,6 +45,7 @@ Consistent daily practice — building towards FAANG placement interviews.
 | [0007-reverse-integer](https://github.com/krtk119/LeetCode-Problems/tree/main/0007-reverse-integer/) | Medium |
 | [0009-palindrome-number](https://github.com/krtk119/LeetCode-Problems/tree/main/0009-palindrome-number/) | Easy |
 | [0012-integer-to-roman](https://github.com/krtk119/LeetCode-Problems/tree/main/0012-integer-to-roman/) | Medium |
+| [0013-roman-to-integer](https://github.com/krtk119/LeetCode-Problems/tree/main/0013-roman-to-integer/) | Easy |
 | [0066-plus-one](https://github.com/krtk119/LeetCode-Problems/tree/main/0066-plus-one/) | Easy |
 | [0069-sqrtx](https://github.com/krtk119/LeetCode-Problems/tree/main/0069-sqrtx/) | Easy |
 | [0070-climbing-stairs](https://github.com/krtk119/LeetCode-Problems/tree/main/0070-climbing-stairs/) | Easy |
@@ -119,6 +121,7 @@ Consistent daily practice — building towards FAANG placement interviews.
 | ------- | ------- |
 | [0001-two-sum](https://github.com/krtk119/LeetCode-Problems/tree/main/0001-two-sum/) | Easy |
 | [0012-integer-to-roman](https://github.com/krtk119/LeetCode-Problems/tree/main/0012-integer-to-roman/) | Medium |
+| [0013-roman-to-integer](https://github.com/krtk119/LeetCode-Problems/tree/main/0013-roman-to-integer/) | Easy |
 | [0169-majority-element](https://github.com/krtk119/LeetCode-Problems/tree/main/0169-majority-element/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
