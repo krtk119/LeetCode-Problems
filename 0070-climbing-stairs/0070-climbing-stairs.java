@@ -1,16 +1,18 @@
 class Solution {
     public int climbStairs(int n) {
-        if (n <= 2) return n;
+        if (n <= 2) 
+            return Math.max(0, n);
 
-        int prev2 = 1;                        // ways to reach step 1
-        int prev1 = 2;                        // ways to reach step 2
+        int step1 = 1;
+        int step2 = 2;
 
         for (int i = 3; i <= n; i++) {
-            int current = prev1 + prev2;      // ways to reach step i
-            prev2 = prev1;
-            prev1 = current;
+            int climb = step1 + step2;
+            step1 = step2;
+            step2 = climb;
         }
 
-        return prev1;
+        return step2;
+        
     }
 }
