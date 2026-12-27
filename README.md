@@ -26,6 +26,7 @@ Consistent daily practice — building towards FAANG placement interviews.
 | [0088-merge-sorted-array](https://github.com/krtk119/LeetCode-Problems/tree/main/0088-merge-sorted-array/) | Easy |
 | [0136-single-number](https://github.com/krtk119/LeetCode-Problems/tree/main/0136-single-number/) | Easy |
 | [0169-majority-element](https://github.com/krtk119/LeetCode-Problems/tree/main/0169-majority-element/) | Easy |
+| [0322-coin-change](https://github.com/krtk119/LeetCode-Problems/tree/main/0322-coin-change/) | Medium |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -74,6 +75,7 @@ Consistent daily practice — building towards FAANG placement interviews.
 | ------- | ------- |
 | [0005-longest-palindromic-substring](https://github.com/krtk119/LeetCode-Problems/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0070-climbing-stairs](https://github.com/krtk119/LeetCode-Problems/tree/main/0070-climbing-stairs/) | Easy |
+| [0322-coin-change](https://github.com/krtk119/LeetCode-Problems/tree/main/0322-coin-change/) | Medium |
 ## Memoization
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -117,6 +119,7 @@ Consistent daily practice — building towards FAANG placement interviews.
 | ------- | ------- |
 | [0100-same-tree](https://github.com/krtk119/LeetCode-Problems/tree/main/0100-same-tree/) | Easy |
 | [0101-symmetric-tree](https://github.com/krtk119/LeetCode-Problems/tree/main/0101-symmetric-tree/) | Easy |
+| [0322-coin-change](https://github.com/krtk119/LeetCode-Problems/tree/main/0322-coin-change/) | Medium |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -151,4 +154,12 @@ Consistent daily practice — building towards FAANG placement interviews.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/krtk119/LeetCode-Problems/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
+## Knapsack Problem
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0322-coin-change](https://github.com/krtk119/LeetCode-Problems/tree/main/0322-coin-change/) | Medium |
+## Complete Knapsack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0322-coin-change](https://github.com/krtk119/LeetCode-Problems/tree/main/0322-coin-change/) | Medium |
 <!---LeetCode Topics End-->
