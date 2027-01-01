@@ -1,20 +1,19 @@
 class Solution {
     public int searchInsert(int[] nums, int target) {
         int left = 0;
-        int right = nums.length - 1;
+	int right = nums.length;
 
-        while (left <= right) {
-            int mid = left + (right - left) / 2;  // find middle
+	while (left < right) {
+		int mid = left + (right - left) / 2;
 
-            if (nums[mid] == target) {
-                return mid;                         // found it
-            } else if (nums[mid] < target) {
-                left = mid + 1;                     // search right half
-            } else {
-                right = mid - 1;                    // search left half
-            }
-        }
+		if (nums[mid] < target) {
+			left = mid + 1;
+		} else {
+			right = mid;
+		}
+	}
 
-        return left;                                // insert position
+	return left;
+    
     }
 }
